@@ -1,0 +1,3 @@
+# For finetune_nemotron.py, evaluate.py and the leaderboard's eval.py (NeMo's WER).
+nemo_toolkit[asr]==3.0.0
+torch==2.15.0
